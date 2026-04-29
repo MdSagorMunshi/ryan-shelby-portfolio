@@ -34,24 +34,15 @@ export async function sendEmail(data: EmailData) {
   }
 
   // Send email
-  await new Promise((resolve, reject) => {
-    setTimeout(async () => {
-      try {
-        await transporter.sendMail({
-          from: process.env.EMAIL_FROM,
-          to: process.env.EMAIL_TO,
-          subject: `New message from ${name}`,
-          text: `
-            Name: ${name}
-            Email: ${email}
-            Message: ${message}
-          `,
-        })
-        resolve(true)
-      } catch (error) {
-        reject(error)
-      }
-    }, 100) // 2-second delay
+  await transporter.sendMail({
+    from: process.env.EMAIL_FROM,
+    to: process.env.EMAIL_TO,
+    subject: `New message from ${name}`,
+    text: `
+      Name: ${name}
+      Email: ${email}
+      Message: ${message}
+    `,
   })
 
   return { success: true }
