@@ -171,20 +171,20 @@ function Hero() {
   )
 }
 
-function Skills() {
-  const skills = [
-    { name: 'Web Development', icon: Code, level: 90 },
-    { name: 'Cybersecurity', icon: Server, level: 85 },
-    { name: 'Mechanical Engineering', icon: Cpu, level: 80 },
-    { name: 'UI/UX Design', icon: Paintbrush, level: 75 },
-    { name: 'DevOps', icon: GitBranch, level: 70 },
-    { name: 'Machine Learning', icon: Brain, level: 65 },
-    { name: 'Blockchain', icon: Link, level: 60 },
-    { name: 'IoT', icon: Wifi, level: 75 },
-    { name: 'Mobile App Development', icon: Smartphone, level: 70 },
-    { name: 'Data Analysis', icon: BarChart, level: 80 },
-  ]
+const skills = [
+  { name: 'Web Development', icon: Code, level: 90 },
+  { name: 'Cybersecurity', icon: Server, level: 85 },
+  { name: 'Mechanical Engineering', icon: Cpu, level: 80 },
+  { name: 'UI/UX Design', icon: Paintbrush, level: 75 },
+  { name: 'DevOps', icon: GitBranch, level: 70 },
+  { name: 'Machine Learning', icon: Brain, level: 65 },
+  { name: 'Blockchain', icon: Link, level: 60 },
+  { name: 'IoT', icon: Wifi, level: 75 },
+  { name: 'Mobile App Development', icon: Smartphone, level: 70 },
+  { name: 'Data Analysis', icon: BarChart, level: 80 },
+]
 
+function Skills() {
   return (
     <motion.section 
       initial={{ opacity: 0, y: 20 }}
@@ -219,14 +219,14 @@ function Skills() {
   )
 }
 
-function Projects() {
-  const projects = [
-    { title: 'Secure Chat App', description: 'End-to-end encrypted messaging application built with React and Node.js.' },
-    { title: 'IoT Home Automation', description: 'Smart home system integrating various sensors and actuators using Raspberry Pi.' },
-    { title: 'Blockchain Voting System', description: 'Decentralized voting platform ensuring transparency and security in elections.' },
-    { title: 'AI-powered Drone', description: 'Autonomous drone with computer vision capabilities for search and rescue operations.' }
-  ]
+const projects = [
+  { title: 'Secure Chat App', description: 'End-to-end encrypted messaging application built with React and Node.js.' },
+  { title: 'IoT Home Automation', description: 'Smart home system integrating various sensors and actuators using Raspberry Pi.' },
+  { title: 'Blockchain Voting System', description: 'Decentralized voting platform ensuring transparency and security in elections.' },
+  { title: 'AI-powered Drone', description: 'Autonomous drone with computer vision capabilities for search and rescue operations.' }
+]
 
+function Projects() {
   return (
     <motion.section 
       initial={{ opacity: 0, y: 20 }}

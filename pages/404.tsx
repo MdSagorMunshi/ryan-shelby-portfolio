@@ -7,14 +7,14 @@ const Custom404: React.FC = () => {
     <div className={styles.container}>
       <div className={styles.content}>
         <h1 className={styles.title}>Oops! 😔</h1>
-        <h2 className={styles.subtitle}>We can't seem to find the page you're looking for.</h2>
+        <h2 className={styles.subtitle}>We can&apos;t seem to find the page you&apos;re looking for.</h2>
         <img
           src="/404-illustration.png"
           alt="404 Not Found"
           className={styles.image}
         />
         <p className={styles.description}>
-          The page you were looking for has either been removed or doesn't exist.
+          The page you were looking for has either been removed or doesn&apos;t exist.
         </p>
         <p className={styles.inquiry}>
           If you have any questions, feel free to reach out at: 
